@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CamShield</string>
+    <string name="scan_ir">IR / Lens Scanner</string>
+    <string name="scan_network">Network Scanner</string>
+    <string name="scan_emf">EMF Detector</string>
+</resources>

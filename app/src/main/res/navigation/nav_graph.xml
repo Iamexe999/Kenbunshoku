@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.hiddencamdetector.ui.home.HomeFragment"
+        android:label="Home">
+        <action
+            android:id="@+id/action_home_to_ir"
+            app:destination="@id/irScannerFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim"/>
+        <action
+            android:id="@+id/action_home_to_network"
+            app:destination="@id/networkScannerFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim"/>
+        <action
+            android:id="@+id/action_home_to_magnetic"
+            app:destination="@id/magneticFragment"
+            app:enterAnim="@anim/nav_default_enter_anim"
+            app:exitAnim="@anim/nav_default_exit_anim"
+            app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+            app:popExitAnim="@anim/nav_default_pop_exit_anim"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/irScannerFragment"
+        android:name="com.hiddencamdetector.ui.ir.IrScannerFragment"
+        android:label="IR Scanner" />
+
+    <fragment
+        android:id="@+id/networkScannerFragment"
+        android:name="com.hiddencamdetector.ui.network.NetworkScannerFragment"
+        android:label="Network Scanner" />
+
+    <fragment
+        android:id="@+id/magneticFragment"
+        android:name="com.hiddencamdetector.ui.magnetic.MagneticFragment"
+        android:label="EMF Detector" />
+
+</navigation>

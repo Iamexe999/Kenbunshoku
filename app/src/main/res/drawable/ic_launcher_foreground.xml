@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield body -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M54,18 L82,30 L82,56 C82,73 68,84 54,90 C40,84 26,73 26,56 L26,30 Z"/>
+    <!-- Camera icon cutout (dark) -->
+    <path
+        android:fillColor="#0A0E1A"
+        android:pathData="M40,44 L40,68 L68,68 L68,44 Z"/>
+    <!-- Lens circle -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M54,48 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0"/>
+    <!-- Inner lens -->
+    <path
+        android:fillColor="#0A0E1A"
+        android:pathData="M54,48 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"/>
+    <!-- Viewfinder bump -->
+    <path
+        android:fillColor="#00FF88"
+        android:pathData="M46,44 L49,40 L59,40 L62,44 Z"/>
+</vector>
